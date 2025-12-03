@@ -1,0 +1,47 @@
+.bod{
+  color: white;
+  background-image: url(moon.jpg);
+}
+.hacker
+{
+  border-color : white;
+  border-width: 5px;
+  border-style: solid;
+  margin-left: 10%;
+  text-align: center;
+  display: inline-block;
+}
+.hacker :hover{
+  color: white;
+  cursor: pointer;
+}
+.hacker2{
+  display: inline-block;
+  border-color: white;
+  border-width: 5px;
+  border-style: solid;
+  margin-left: 30%;
+  text-align: center;
+}
+.hacker2 :hover{
+  color: white;
+  cursor: pointer;
+}
+.course{
+  text-align: center;
+}
+.domain{
+  text-align: center;
+}
+.cyber{
+  text-align: center;
+}
+.vedio{
+  text-align: center;
+}
+.best{
+  text-align: center;
+}
+.search:hover{
+  cursor: pointer;
+}
